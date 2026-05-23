@@ -1,4 +1,4 @@
--- Script Random Kata by asisten (Final)
+-- Script Random Kata by asisten (Final - Auto Clear)
 local player = game.Players.LocalPlayer
 local coregui = game:GetService("CoreGui")
 
@@ -74,7 +74,6 @@ local kataList = {
 
 local blacklist = {}
 
--- Fungsi cek apakah kata sudah masuk blacklist
 local function isBlacklisted(kata)
     for _, v in ipairs(blacklist) do
         if v == kata then return true end
@@ -82,7 +81,6 @@ local function isBlacklisted(kata)
     return false
 end
 
--- Fungsi cari kata
 local function cariKata(prefix)
     prefix = prefix:lower()
     local candidates = {}
@@ -99,14 +97,15 @@ local function cariKata(prefix)
     return chosen
 end
 
--- Fungsi reset
 local function resetBlacklist()
     blacklist = {}
     outputLabel.Text = "Blacklist direset!"
+    textBox.Text = ""
+    textBox:CaptureFocus()
 end
 
--- Event tombol
-cariBtn.MouseButton1Click:Connect(function()
+-- Fungsi yang dijalankan setelah pencarian
+local function lakukanPencarian()
     local prefix = textBox.Text
     if prefix == "" then
         outputLabel.Text = "Masukkan prefix!"
@@ -118,23 +117,20 @@ cariBtn.MouseButton1Click:Connect(function()
     else
         outputLabel.Text = "kata habis"
     end
-end)
+    -- Kosongkan textBox dan fokus kembali
+    textBox.Text = ""
+    textBox:CaptureFocus()
+end
 
+-- Tombol Cari
+cariBtn.MouseButton1Click:Connect(lakukanPencarian)
+
+-- Tombol Reset
 resetBtn.MouseButton1Click:Connect(resetBlacklist)
 
--- Support Enter
+-- Enter
 textBox.FocusLost:Connect(function(enterPressed)
     if enterPressed then
-        local prefix = textBox.Text
-        if prefix == "" then
-            outputLabel.Text = "Masukkan prefix!"
-            return
-        end
-        local hasil = cariKata(prefix)
-        if hasil then
-            outputLabel.Text = hasil
-        else
-            outputLabel.Text = "kata habis"
-        end
+        lakukanPencarian()
     end
 end)
