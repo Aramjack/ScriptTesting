@@ -7,7 +7,7 @@ local kataNormal = {
 }
 
 local kataJebakan = {
-"nothopac", "ktrovolt", "kurs", "pers", "aframax", mystax", "nothopax", "offax", "leschenault", "megaelektronvolt", "skors", "addax", "affix", "gapl", "isopl", "apopl", "stopl", "multikompl", "dompl", "annex", "bordeaux", "lex", "sphinx", "unisex", "alkesprev", "anev", "brigkav", "hiv", "hpv", "kadiv", "kikav", "lev", "molotov", "monev", "pemprov", "pusdikkav", "pussenkav", "yonkav", "lex", "lux", "max", "chx", "marx", "ilex", "prix", "coix", "forex", "annex". "olfax", "murex", "cimex", "ninvox", "helix". "komix", "offax", "inbox", "vitex", "vilex", "natrix", "confix", "caronx", "mystax", "bombyx", "bodrex", "unisex", "softex", "sphinx", "phoenix", "trionyx", "anjay", "buggy", "somay", "ngeh", "geh", "aneh", "aceh"
+"nothopac", "ktrovolt", "kurs", "pers", "aframax", "mystax", "nothopax", "offax", "leschenault", "megaelektronvolt", "skors", "addax", "affix", "gapl", "isopl", "apopl", "stopl", "multikompl", "dompl", "annex", "bordeaux", "lex", "sphinx", "unisex", "alkesprev", "anev", "brigkav", "hiv", "hpv", "kadiv", "kikav", "lev", "molotov", "monev", "pemprov", "pusdikkav", "pussenkav", "yonkav", "lex", "lux", "max", "chx", "marx", "ilex", "prix", "coix", "forex", "annex". "olfax", "murex", "cimex", "ninvox", "helix". "komix", "offax", "inbox", "vitex", "vilex", "natrix", "confix", "caronx", "mystax", "bombyx", "bodrex", "unisex", "softex", "sphinx", "phoenix", "trionyx", "anjay", "buggy", "somay", "ngeh", "geh", "aneh", "aceh"
 }
 -- ================================================
 
